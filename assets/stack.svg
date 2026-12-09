@@ -72,7 +72,7 @@ text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font
 <text x="189.0" y="278" font-weight="700" class="cy" style="font-size:13px">Replit</text>
 <rect x="235.4" y="258" width="65.0" height="30" fill="#00d9ff" fill-opacity=".06" stroke="#00d9ff" stroke-opacity=".55"/>
 <path d="M235.4 266V258H243.4" fill="none" stroke="#00d9ff" stroke-width="2"/>
-<text x="248.4" y="278" font-weight="700" class="cy" style="font-size:13px">Google Colab</text>
+<text x="570.4" y="278" font-weight="700" class="cy" style="font-size:13px">Google Colab</text>
 </g>
 <g class="ln" style="animation-delay:0.65s">
 <text x="52" y="322" class="dim" style="font-size:13px">front-end</text>
