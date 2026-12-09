@@ -5,11 +5,7 @@
 <img src="./assets/stack.svg" width="100%" align="top" alt="Tech stack. Languages: C#, JavaScript, Python. Frameworks: .NET, Node.js, FastAPI. Cloud: AWS. Front-end: React, Next.js, Three.js, Tailwind CSS.">
 <img src="./assets/writing.svg" width="100%" align="top" alt="Writing: latest articles on DEV Community">
 <!-- writing:start -->
-<a href="https://dev.to/georgekobaidze/c-15-unpacked-the-retro-new-feature-nobody-expected-in-2026-38a"><img src="./assets/writing/post-1.svg" width="100%" align="top" alt="C# 15 Unpacked: The Retro New Feature Nobody Expected in 2026 — published 2026-11-24, 30 reactions, 2 comments"></a>
-<a href="https://dev.to/georgekobaidze/c-15-unpacked-practical-use-cases-for-unions-with-real-examples-e32"><img src="./assets/writing/post-2.svg" width="100%" align="top" alt="C# 15 Unpacked: Practical Use Cases for Unions with Real Examples — published 2026-11-23, 39 reactions, 17 comments"></a>
-<a href="https://dev.to/georgekobaidze/c-15-unpacked-popping-the-hood-on-unions-and-finding-a-struct-59f0"><img src="./assets/writing/post-3.svg" width="100%" align="top" alt="C# 15 Unpacked: Popping the Hood on Unions and Finding a Struct — published 2026-11-21, 22 reactions, 2 comments"></a>
-<a href="https://dev.to/georgekobaidze/c-15-unpacked-unions-have-arrived-heres-why-they-matter-48je"><img src="./assets/writing/post-4.svg" width="100%" align="top" alt="C# 15 Unpacked: Unions Have Arrived. Here&#x27;s Why They Matter — published 2026-11-19, 51 reactions, 20 comments"></a>
-<a href="https://dev.to/georgekobaidze/net-11-unpacked-why-im-recommending-sts-this-time-lnj"><img src="./assets/writing/post-5.svg" width="100%" align="top" alt=".NET 11 Unpacked: Why I&#x27;m Recommending STS This Time — published 2026-11-15, 33 reactions, 3 comments"></a>
+
 <!-- writing:end -->
 <a href="https://dev.to/georgekobaidze"><img src="./assets/writing/all-articles.svg" width="100%" align="top" alt="Read all articles on DEV Community"></a>
 <img src="./assets/footer.svg" width="100%" align="top" alt="Connection closed.">
