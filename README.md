@@ -1,7 +1,5 @@
 <p align="center">
 <img src="./assets/header.svg" width="100%" align="top" alt="Giorgi Kobaidze — software engineer and engineering manager. 10 years of C# and .NET, back-end at heart. Building open-source tools under Pilotronica.">
-<img src="./assets/links.svg" width="100%" align="top" alt="Links">
-<a href="https://dev.to/georgekobaidze"><img src="./assets/links/dev.svg" width="20%" align="top" alt="DEV Community"></a><a href="https://www.linkedin.com/in/giorgikobaidze/"><img src="./assets/links/linkedin.svg" width="20%" align="top" alt="LinkedIn"></a><a href="https://x.com/georgekobaidze"><img src="./assets/links/x.svg" width="20%" align="top" alt="X"></a><a href="https://www.youtube.com/@Pilotronica"><img src="./assets/links/youtube.svg" width="20%" align="top" alt="YouTube"></a><a href="https://discord.com/users/571315867426488330"><img src="./assets/links/discord.svg" width="20%" align="top" alt="Discord"></a>
 <img src="./assets/contribution-city.svg" width="100%" align="top" alt="Contribution city: an isometric night skyline with one building per day of the last year. 1,157 contributions, busiest day May 23 with 43.">
 <img src="./assets/projects.svg" width="100%" align="top" alt="Projects">
 <img src="./assets/stack.svg" width="100%" align="top" alt="Tech stack. Languages: C#, JavaScript, Python. Frameworks: .NET, Node.js, FastAPI. Cloud: AWS. Front-end: React, Next.js, Three.js, Tailwind CSS.">
